@@ -1,0 +1,78 @@
+{"characters": [
+    {
+        "chapter": "Ultramarines",
+        "faction": "Imperium Of Man",
+        "name": "Titus",
+        "subfaction": "Adeptus Astartes",
+        "status": "Alive",
+        "quotes": [
+            "Try to keep up.",
+            "You will die when and where he chooses, not over some personal vendetta!",
+            "Brothers! We hold this ground in the name of the primarch!"
+        ]
+    },
+    {
+        "chapter": "Luna Wolves",
+        "faction": "Imperium Of Man",
+        "name": "Loken",
+        "subfaction": "Adeptus Astartes",
+        "status": "Dead",
+        "quotes": []
+    },
+    {
+        "chapter": "Ultramarines",
+        "faction": "Imperium Of Man",
+        "name": "Calgar",
+        "subfaction": "Adeptus Astartes",
+        "status": "Alive",
+        "quotes": ["Brothers! The heretics clamor for a taste of victory, but we will defy them this day as we have defied them for ten millennia!"]
+    },
+    {
+        "chapter": "",
+        "faction": "Chaos",
+        "name": "Horus",
+        "subfaction": "Chaos Undivided",
+        "status": "Dead",
+        "quotes": []
+    },
+    {
+        "chapter": "Imperial Fists",
+        "faction": "Imperium Of Man",
+        "name": "Rogal Dorn",
+        "subfaction": "Adeptus Astartes",
+        "status": "Missing",
+        "quotes": []
+    },
+    {
+        "chapter": "Blood Angels",
+        "faction": "Imperium Of Man",
+        "name": "Dante",
+        "subfaction": "Adeptus Astartes",
+        "status": "Alive",
+        "quotes": []
+    },
+    {
+        "chapter": "Luna Wolves",
+        "faction": "Imperium Of Man",
+        "name": "Nero Vipus",
+        "subfaction": "Adeptus Astartes",
+        "status": "Dead",
+        "quotes": ["I left it behind. It was getting in the way."]
+    },
+    {
+        "chapter": "Blood Angels",
+        "faction": "Imperium Of Man",
+        "name": "Sanguinius",
+        "subfaction": "Adeptus Astartes",
+        "status": "Dead",
+        "quotes": []
+    },
+    {
+        "chapter": "",
+        "faction": "Chaos",
+        "name": "Mortarion",
+        "subfaction": "Nurgle",
+        "status": "",
+        "quotes": []
+    }
+]}

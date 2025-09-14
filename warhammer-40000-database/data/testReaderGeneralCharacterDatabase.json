@@ -1,0 +1,23 @@
+{
+    "characters": [
+        {
+            "name": "Titus",
+            "faction": "ImperiumOfMan",
+            "subfaction": "AdeptusAstartes",
+            "chapter": "Ultramarines",
+            "status": "Alive",
+            "quotes": [
+                "Try to keep up.",
+                "You will die when and where he chooses, not over some personal vendetta!"
+            ]
+        },
+        {
+            "name": "Loken",
+            "faction": "ImperiumOfMan",
+            "subfaction": "AdeptusAstartes",
+            "chapter": "Emperor'sChildren",
+            "status": "Dead",
+            "quotes": []
+        }
+    ]
+}
